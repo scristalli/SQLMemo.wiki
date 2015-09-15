@@ -23,4 +23,5 @@
 * Add and edit your bookmarks by clicking on Manage
 * Enjoy retrieving your bookmarks with one simple click! By clicking on a saved query, you will insert it in your worksheet.
 
+[Click to view large version of image](http://scristalli.github.io/SQLMemo/img/sqlmemo.png)
 ![](http://scristalli.github.io/SQLMemo/img/sqlmemo.png)
